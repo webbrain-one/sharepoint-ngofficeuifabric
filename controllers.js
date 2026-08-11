@@ -86,16 +86,9 @@ angular.module('myApp.controllers', [])
 		console.log(data);
 
 		EmployeeTerminationFactory.createRequest(data).then(function (results) {
-			// Code block
-
-			return results;
 			console.log(results);
-			// history.go(-1);
-
+			history.go(-1);
 		});
-		
-
-		{history.go(-1);};
 	}
 
  	//Search users asynchronously 
